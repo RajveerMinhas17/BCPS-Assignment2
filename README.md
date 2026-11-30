@@ -4,9 +4,9 @@ Three beginner projects made with the RAPTOR flowchart tool.
 
 | # | Project | Folder |
 |---|---------|--------|
-| 1 | Addition | `1-addition` |
-| 2 | Multiplication | `2-multiplication` |
-| 3 | Simple Interest | `3-interest` |
+| 1 | Addition | `Addition` |
+| 2 | Multiplication | `Multiplication` |
+| 3 | Simple Interest | `Interest` |
 
 Each folder contains:
 - the RAPTOR file (`.rap`)
