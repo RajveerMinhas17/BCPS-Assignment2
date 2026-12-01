@@ -1,16 +1,33 @@
 # BCPS-Assignment2
 
-Three beginner projects made with the RAPTOR flowchart tool.
+Six beginner programs made as flowcharts with the RAPTOR flowchart tool.
 
-| # | Project | Folder |
-|---|---------|--------|
-| 1 | Addition | `Addition` |
-| 2 | Simple Interest | `Interest` |
-| 3 | Multiplication | `Multiplication` |
+## Files
 
-Each folder contains:
-- the RAPTOR file (`.rap`)
-- a README with the flowchart steps and a sample run
-- the same program in Python for comparison
+| # | Program | File | What it does |
+|---|---------|------|--------------|
+| 1 | Addition | `Addition.rap` | Adds two numbers and shows the result |
+| 2 | Multiplication | `Multiplication.rap` | Multiplies two numbers and shows the result |
+| 3 | Simple Interest | `Interest.rap` | Calculates simple interest from principal, rate and time |
+| 4 | Fibonacci Series | `Fibonacci.rap` | Prints the Fibonacci numbers up to a limit N |
+| 5 | Armstrong Number | `Armstrong.rap` | Checks whether a number is an Armstrong number |
+| 6 | Sum of Digits | `SumOfDigits.rap` | Adds up all the digits of a number |
 
-Made by: Rajveer, BCA (AI & ML), Chitkara University
+## How to run
+
+1. Install RAPTOR.
+2. Open any `.rap` file from this repository.
+3. Click the Play button and enter the input when asked.
+
+## Sample runs
+
+| Program | Input | Output |
+|---------|-------|--------|
+| Fibonacci | 10 | 1 2 3 5 8 |
+| Armstrong | 153 | Armstrong |
+| Armstrong | 123 | Not Armstrong |
+| Sum of Digits | 123 | 6 |
+
+## Made by
+
+Rajveer, BCA (AI & ML), Chitkara University
