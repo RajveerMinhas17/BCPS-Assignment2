@@ -1,6 +1,6 @@
 # BCPS-Assignment2
 
-Eight beginner programs made as flowcharts with the RAPTOR flowchart tool.
+Eleven beginner programs made as flowcharts with the RAPTOR flowchart tool.
 
 ## Files
 
@@ -14,6 +14,9 @@ Eight beginner programs made as flowcharts with the RAPTOR flowchart tool.
 | 6 | Sum of Digits | `6_SumOfDigits.rap` | Adds up all the digits of a number |
 | 7 | Even or Odd | `7_EvenOdd.rap` | Checks whether a number is even or odd |
 | 8 | Largest of Three Numbers | `8_LargestOfThreeNumbers.rap` | Finds the largest of three numbers |
+| 9 | Even Numbers in a Range | `9_EvenNoInRange.rap` | Prints all the even numbers between a start and an end number |
+| 10 | Factorial | `10_Factorial.rap` | Finds the factorial of a number |
+| 11 | Salary Calculation | `11_SalaryCalc.rap` | Calculates HRA, DA, TA and gross salary from the basic salary |
 
 ## How to run
 
