@@ -1,6 +1,6 @@
 # BCPS-Assignment2
 
-Eleven beginner programs made as flowcharts with the RAPTOR flowchart tool.
+Fourteen beginner programs made as flowcharts with the RAPTOR flowchart tool.
 
 ## Files
 
@@ -17,6 +17,9 @@ Eleven beginner programs made as flowcharts with the RAPTOR flowchart tool.
 | 9 | Even Numbers in a Range | `9_EvenNoInRange.rap` | Prints all the even numbers between a start and an end number |
 | 10 | Factorial | `10_Factorial.rap` | Finds the factorial of a number |
 | 11 | Salary Calculation | `11_SalaryCalc.rap` | Calculates HRA, DA, TA and gross salary from the basic salary |
+| 12 | Palindrome Number | `12_Palindrome.rap` | Reverses a number and checks whether it is a palindrome |
+| 13 | Reverse of a Number | `13_ReverseOfANumber.rap` | Reverses the digits of a number and shows the result |
+| 14 | ATM Menu | `14_ATM.rap` | Simulates an ATM with balance inquiry, withdrawal, deposit and exit |
 
 ## How to run
 
